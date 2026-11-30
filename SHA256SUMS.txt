@@ -1,2 +1,2 @@
-c8d083912f18e4ebde80ab9a77ca5ca0394d0db592c56acbda5b561eff1aebff  麻雀儿-arm64.apk
-a10c3cdd5459daf95441f9e52d1dc1886fd8d65973b1af9dbd34f1d305ebb3e8  麻雀儿.apk
+5fffafa0eec577e64f389eed8bac0afc5442b32307b5f69aa902b7f56ae74a2e  maqueer-v1.6.2-arm64.apk
+c55dab405f757237245dbc15f3c5333bbf39394dbba300ce2dc68ea6b062629f  maqueer-v1.6.2-universal.apk

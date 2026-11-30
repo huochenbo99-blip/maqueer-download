@@ -1,18 +1,18 @@
 {
-  "version": "1.6.0",
-  "date": "2026-11-27",
-  "notes": "# 麻雀儿 v1.6.0\n\n发布日期：2026-11-27\n\n## 课表\n\n- 表头显示每一列对应的具体日期，例如周五显示 `五 / 11.27`。\n- 「今天」整列高亮加强：表头用主题色填充，列内加淡色底和边框；翻到其他周时不会误标今天。\n\n## 成绩\n\n- 「已修学分」只统计已通过的课程（及格及以上），不及格课程不再计入。\n- 登录过期时直接提供「重新登录」按钮。\n\n## 功能精简\n\n- 删除校园论坛、教师评分、快递功能及相关入口、后端代码和隐私说明。\n- 首页快捷入口只保留：成绩、考试、付款码。\n\n## 上课提醒\n\n- 提前时间改为表盘式选择，范围 0–2 小时、0–59 分（默认 30 分钟），不再固定 30/15 分钟两档。\n- 同一门课同一天有两节或三节时，只在第一节前提醒一次。\n- 通知标题按提前时间显示「还有 30 分钟上课」「还有 1 小时 30 分钟上课」等。\n\n## 教务登录\n\n- 每次请求后把教务服务器轮换的 Cookie 写回本地，避免带着旧会话启动。\n- App 在前台时每 10 分钟轻触一次教务首页，降低会话过期频率。\n- 新增「自动登录」开关：可选保存教务账号密码到系统安全存储，会话过期后在内置网页自动填写并重新登录；关闭开关立即删除密码。\n- 自动登录使用的密码不会被上传，隐私政策已同步更新。\n",
-  "page_url": "https://huochenbo99-blip.github.io/maqueer-download/",
+  "version": "1.6.2",
+  "date": "2026-12-01",
+  "notes": "# 麻雀儿 v1.6.2\n\n发布日期：2026-12-01\n\n## 教务登录\n\n- 登录方式改为**应用内直接输入学号、密码**（移植自课表小程序的登录算法），\n  登录、课表、成绩、考试共用同一条网络连接，修复鸿蒙等设备上\n  “网页登录成功但取不到课表”的问题。\n- 内置网页登录保留为兜底：需要验证码或账号密码登录异常时，可在登录页\n  选择「改用网页登录」。\n- 会话过期时自动用本机保存的账号密码静默重登。\n\n## 账号保存\n\n- 教务账号密码、校园卡密码改由本机原生存储：\n  - 支持系统安全存储的设备（普通安卓）使用 Android Keystore 加密；\n  - 鸿蒙等不支持系统安全存储的设备，自动降级为应用私有目录内的\n    AES/GCM 加密存储，**仍然只保存在本机，不会上传**。\n- 修复华为鸿蒙设备上教务账号无法保存的问题。\n- 「我的 → 教务」新增「自动登录」开关：可查看账号保存状态与当前存储方式，\n  关闭开关会立即删除本机保存的账号密码。\n\n## 隐私政策\n\n- 更新登录方式与本地凭证存储说明（2026-12-01 版）。\n",
+  "page_url": "https://gitee.com/hcb0007/maqueer-download/releases/tag/v1.6.2",
   "assets": {
     "arm64": {
-      "url": "https://huochenbo99-blip.github.io/maqueer-download/%E9%BA%BB%E9%9B%80%E5%84%BF-arm64.apk",
-      "sha256": "c8d083912f18e4ebde80ab9a77ca5ca0394d0db592c56acbda5b561eff1aebff",
-      "size": 21727581
+      "url": "https://gitee.com/hcb0007/maqueer-download/releases/download/v1.6.2/maqueer-v1.6.2-arm64.apk",
+      "sha256": "5fffafa0eec577e64f389eed8bac0afc5442b32307b5f69aa902b7f56ae74a2e",
+      "size": 21793401
     },
     "universal": {
-      "url": "https://huochenbo99-blip.github.io/maqueer-download/%E9%BA%BB%E9%9B%80%E5%84%BF.apk",
-      "sha256": "a10c3cdd5459daf95441f9e52d1dc1886fd8d65973b1af9dbd34f1d305ebb3e8",
-      "size": 61132231
+      "url": "https://gitee.com/hcb0007/maqueer-download/releases/download/v1.6.2/maqueer-v1.6.2-universal.apk",
+      "sha256": "c55dab405f757237245dbc15f3c5333bbf39394dbba300ce2dc68ea6b062629f",
+      "size": 61345507
     }
   }
 }
