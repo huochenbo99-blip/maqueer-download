@@ -1,0 +1,18 @@
+{
+  "version": "1.6.3",
+  "date": "2026-12-01",
+  "notes": "# 麻雀儿 v1.6.3\n\n发布日期：2026-12-01\n\n## 考试提醒\n\n- 提醒提前量改为按天：不提醒 / 考试开始时 / 提前 1、2、3、5、7 天，默认提前 1 天。\n\n## 教务登录\n\n- 每次打开 App 自动登录教务：有缓存会话先静默刷新，会话过期自动用本机保存的账号密码重登。\n- 打开成绩页时如果还没登录，会先自动登录再查询，不再需要先去「我的」点「登录教务」。\n- 修复教务会话过期时被误判为「没有查询到成绩」的问题；成绩接口增加超时，避免一直转圈。\n",
+  "page_url": "https://gitee.com/hcb0007/maqueer-download/releases/tag/v1.6.3",
+  "assets": {
+    "arm64": {
+      "url": "https://gitee.com/hcb0007/maqueer-download/releases/download/v1.6.3/maqueer-v1.6.3-arm64.apk",
+      "sha256": "585961a4776faf0db4e7ce20c329322bf80ba43e149b9f2734a5bb59a2159171",
+      "size": 21793401
+    },
+    "universal": {
+      "url": "https://gitee.com/hcb0007/maqueer-download/releases/download/v1.6.3/maqueer-v1.6.3-universal.apk",
+      "sha256": "49bbb9dcfb4e508c6e48a6a79e80440ccf014578187bd18856391042395713cc",
+      "size": 61345507
+    }
+  }
+}

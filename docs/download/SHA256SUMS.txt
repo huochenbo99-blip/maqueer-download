@@ -1,0 +1,2 @@
+5fffafa0eec577e64f389eed8bac0afc5442b32307b5f69aa902b7f56ae74a2e  maqueer-v1.6.2-arm64.apk
+c55dab405f757237245dbc15f3c5333bbf39394dbba300ce2dc68ea6b062629f  maqueer-v1.6.2-universal.apk

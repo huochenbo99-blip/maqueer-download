@@ -1,0 +1,69 @@
+# 云 Mac 构建（Codemagic / GitHub Actions）
+#
+# 说明：
+# - ios-unsigned：不需要 Apple 开发者账号，产出未签名 IPA，可在 Windows 上用
+#   Sideloadly / AltStore 用自己的 Apple ID 签名安装（免费账号 7 天有效）。
+# - ios-signed：需要 Apple Developer 账号 + 在 Codemagic 配置 App Store Connect
+#   API Key；产物可直接上传 TestFlight / App Store。
+# - android-release：顺便在云上打 Android 正式包。
+#
+# 本工程使用 Flutter 的 Swift Package Manager（SPM）管理 iOS 依赖，
+# 不需要 pod install；Codemagic 的 Flutter stable 会自动解析 SPM 包。
+
+workflows:
+  ios-unsigned:
+    name: iOS unsigned IPA
+    max_build_duration: 60
+    environment:
+      flutter: stable
+      xcode: latest
+    scripts:
+      - name: Enable Swift Package Manager
+        script: flutter config --enable-swift-package-manager
+      - name: Get Flutter packages
+        script: flutter pub get
+      - name: Build iOS without code signing
+        script: flutter build ios --release --no-codesign
+      - name: Package unsigned IPA
+        script: |
+          cd build/ios/iphoneos
+          rm -rf Payload Maqueer-unsigned.ipa
+          mkdir Payload
+          cp -r Runner.app Payload/
+          zip -r Maqueer-unsigned.ipa Payload
+    artifacts:
+      - build/ios/iphoneos/Maqueer-unsigned.ipa
+
+  ios-signed:
+    name: iOS signed IPA (needs Apple Developer)
+    max_build_duration: 90
+    environment:
+      flutter: stable
+      xcode: latest
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.hcb.henauApp
+    scripts:
+      - name: Enable Swift Package Manager
+        script: flutter config --enable-swift-package-manager
+      - name: Get Flutter packages
+        script: flutter pub get
+      - name: Build signed IPA
+        script: flutter build ipa --release --export-method app-store
+    artifacts:
+      - build/ios/ipa/*.ipa
+
+  android-release:
+    name: Android release APK
+    max_build_duration: 30
+    environment:
+      flutter: stable
+      java: 17
+    scripts:
+      - name: Get Flutter packages
+        script: flutter pub get
+      - name: Build APK
+        script: flutter build apk --release
+    artifacts:
+      - build/app/outputs/flutter-apk/app-release.apk
+

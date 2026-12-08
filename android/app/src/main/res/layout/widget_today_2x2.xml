@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg"
+    android:orientation="vertical"
+    android:padding="10dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/widget_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:text="今日 · 第13周 周一"
+            android:textColor="#6B7280"
+            android:textSize="9.5sp"
+            tools:text="今日 · 第13周 周一" />
+
+        <TextView
+            android:id="@+id/widget_tag"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:text="下一节"
+            android:textColor="#2F7D4F"
+            android:textSize="8.5sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/widget_empty"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:text="今天没课，好好休息"
+        android:textColor="#8A9099"
+        android:textSize="10.5sp"
+        android:visibility="gone" />
+
+    <LinearLayout
+        android:id="@+id/widget_t_row_1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/widget_row_plain"
+        android:gravity="center_vertical"
+        android:minHeight="22dp"
+        android:orientation="horizontal"
+        android:paddingLeft="4dp"
+        android:paddingRight="4dp"
+        android:paddingTop="3dp"
+        android:paddingBottom="3dp">
+
+        <TextView
+            android:id="@+id/widget_t_time_1"
+            android:layout_width="30dp"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:textColor="#6B7280"
+            android:textSize="7.5sp"
+            tools:text="08:00" />
+
+        <TextView
+            android:id="@+id/widget_t_text_1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="3dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="#33403A"
+            android:textSize="8.5sp"
+            tools:text="高等数学 · D308" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/widget_t_row_2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:background="@drawable/widget_row_plain"
+        android:gravity="center_vertical"
+        android:minHeight="22dp"
+        android:orientation="horizontal"
+        android:paddingLeft="4dp"
+        android:paddingRight="4dp"
+        android:paddingTop="3dp"
+        android:paddingBottom="3dp">
+
+        <TextView
+            android:id="@+id/widget_t_time_2"
+            android:layout_width="30dp"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:textColor="#6B7280"
+            android:textSize="7.5sp" />
+
+        <TextView
+            android:id="@+id/widget_t_text_2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="3dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="#33403A"
+            android:textSize="8.5sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/widget_t_row_3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:background="@drawable/widget_row_plain"
+        android:gravity="center_vertical"
+        android:minHeight="22dp"
+        android:orientation="horizontal"
+        android:paddingLeft="4dp"
+        android:paddingRight="4dp"
+        android:paddingTop="3dp"
+        android:paddingBottom="3dp">
+
+        <TextView
+            android:id="@+id/widget_t_time_3"
+            android:layout_width="30dp"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:textColor="#6B7280"
+            android:textSize="7.5sp" />
+
+        <TextView
+            android:id="@+id/widget_t_text_3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="3dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="#33403A"
+            android:textSize="8.5sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/widget_t_row_4"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:background="@drawable/widget_row_plain"
+        android:gravity="center_vertical"
+        android:minHeight="22dp"
+        android:orientation="horizontal"
+        android:paddingLeft="4dp"
+        android:paddingRight="4dp"
+        android:paddingTop="3dp"
+        android:paddingBottom="3dp">
+
+        <TextView
+            android:id="@+id/widget_t_time_4"
+            android:layout_width="30dp"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:textColor="#6B7280"
+            android:textSize="7.5sp" />
+
+        <TextView
+            android:id="@+id/widget_t_text_4"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="3dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="#33403A"
+            android:textSize="8.5sp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/widget_t_row_5"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:background="@drawable/widget_row_plain"
+        android:gravity="center_vertical"
+        android:minHeight="22dp"
+        android:orientation="horizontal"
+        android:paddingLeft="4dp"
+        android:paddingRight="4dp"
+        android:paddingTop="3dp"
+        android:paddingBottom="3dp">
+
+        <TextView
+            android:id="@+id/widget_t_time_5"
+            android:layout_width="30dp"
+            android:layout_height="wrap_content"
+            android:maxLines="1"
+            android:textColor="#6B7280"
+            android:textSize="7.5sp" />
+
+        <TextView
+            android:id="@+id/widget_t_text_5"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="3dp"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:textColor="#33403A"
+            android:textSize="8.5sp" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/widget_spacer"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <TextView
+        android:id="@+id/widget_more"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="#8A9099"
+        android:textSize="8sp"
+        android:visibility="gone" />
+</LinearLayout>
